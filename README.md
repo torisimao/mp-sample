@@ -10,7 +10,8 @@ mp言語用のサンプルです
 ./rt/テキスト配列 ： テキスト配列クラスの実装コード  
 
 ## ライセンス  
-パブリックドメインです  
+[わかりやすい](https://github.com/torisimao/mp-sample/blob/main/利用の条件.md)  
+[本文](https://github.com/torisimao/mp-sample/blob/main/LICENSE)  
 
 ## サンプル画像  
 ![mp言語のサンプルコード画像](./サンプル画像.webp)
